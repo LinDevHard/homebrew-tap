@@ -10,25 +10,25 @@ class Wadb < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/LinDevHard/wadb/releases/download/v1.3.0/wadb-darwin-arm64-1.3.0.tar.gz"
-      sha256 "cc928ba9e9a94700aa23eeb8dd423e3af3a442558d7e66645cffe65697b0ca30"
+      url "https://github.com/LinDevHard/wadb/releases/download/v1.4.0/wadb-darwin-arm64-1.4.0.tar.gz"
+      sha256 "b5d34185d1054d6570426b182d316cb9b74a290257a8225c548235b7b422947e"
     end
 
     on_intel do
-      url "https://github.com/LinDevHard/wadb/releases/download/v1.3.0/wadb-darwin-amd64-1.3.0.tar.gz"
-      sha256 "435b534095fa5a6ad8dd25d44761c076444dfe4c5b1dc7f5dcfd85123e0224db"
+      url "https://github.com/LinDevHard/wadb/releases/download/v1.4.0/wadb-darwin-amd64-1.4.0.tar.gz"
+      sha256 "9e67d09edcd70d00abbd88c07543bdc955117812eca62fc2aaa8fe36dd399e84"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/LinDevHard/wadb/releases/download/v1.3.0/wadb-linux-arm64-1.3.0.tar.gz"
-      sha256 "110d5ecdea04d057bb31031460f79cea7d75176abe407a0bcb7d94e440c006da"
+      url "https://github.com/LinDevHard/wadb/releases/download/v1.4.0/wadb-linux-arm64-1.4.0.tar.gz"
+      sha256 "89357423c6cf70ca0f95c2c27bd66d346fe5e336fcde9c243a52689861b79776"
     end
 
     on_intel do
-      url "https://github.com/LinDevHard/wadb/releases/download/v1.3.0/wadb-linux-amd64-1.3.0.tar.gz"
-      sha256 "82172ef994b09f0e845e0181b2df9b42ccb39c603a7059d2315b0205e42b90df"
+      url "https://github.com/LinDevHard/wadb/releases/download/v1.4.0/wadb-linux-amd64-1.4.0.tar.gz"
+      sha256 "2cf2e0765c5e19c2f9647b8278cfaa601bc0380abe76d989b20ab1554ddf8652"
     end
   end
 
